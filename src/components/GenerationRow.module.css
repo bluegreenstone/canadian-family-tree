@@ -1,0 +1,38 @@
+.row {
+  display: grid;
+  grid-template-columns: var(--card-w) var(--card-w) var(--card-w);
+  column-gap: 56px;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  z-index: 1;
+}
+
+.coupleRow {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  column-gap: 56px;
+  position: relative;
+  z-index: 1;
+}
+
+.spouseCell {
+  display: flex;
+  align-items: center;
+}
+
+.addSpouse {
+  border: 1.5px dashed var(--line);
+  background: transparent;
+  color: var(--muted-ink);
+  border-radius: 999px;
+  padding: 8px 16px;
+  font-size: 13px;
+}
+
+.addSpouse:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: rgba(29, 53, 87, 0.05);
+}

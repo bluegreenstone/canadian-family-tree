@@ -1,0 +1,60 @@
+.dialog {
+  border: none;
+  border-radius: 12px;
+  padding: 0;
+  width: 400px;
+  max-width: calc(100vw - 32px);
+  box-shadow: 0 12px 40px rgba(20, 24, 33, 0.25);
+}
+
+.inner {
+  padding: 22px 24px 20px;
+}
+
+.title {
+  font-family: var(--serif);
+  font-size: 18px;
+  font-weight: 700;
+  margin: 0 0 10px;
+}
+
+.body {
+  font-size: 13.5px;
+  line-height: 1.55;
+  color: #3c424e;
+  margin: 0;
+}
+
+.buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.btn {
+  border-radius: 8px;
+  padding: 9px 18px;
+  font-size: 13.5px;
+  font-weight: 600;
+  border: 1px solid transparent;
+}
+
+.confirm {
+  background: #b3261e;
+  color: #fff;
+}
+
+.confirm:hover {
+  background: #931f18;
+}
+
+.cancel {
+  background: #fff;
+  color: var(--ink);
+  border-color: #cdd2da;
+}
+
+.cancel:hover {
+  background: #f2f4f7;
+}

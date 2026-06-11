@@ -1,0 +1,158 @@
+.dialog {
+  border: none;
+  border-radius: 12px;
+  padding: 0;
+  width: 420px;
+  max-width: calc(100vw - 32px);
+  box-shadow: 0 12px 40px rgba(20, 24, 33, 0.25);
+}
+
+.inner {
+  padding: 22px 24px 20px;
+}
+
+.title {
+  font-family: var(--serif);
+  font-size: 19px;
+  font-weight: 700;
+  margin: 0 0 16px;
+}
+
+.field {
+  margin-bottom: 14px;
+}
+
+.label {
+  display: block;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--ink);
+  margin-bottom: 5px;
+}
+
+.required {
+  color: #b3261e;
+}
+
+.input {
+  width: 100%;
+  border: 1px solid #cdd2da;
+  border-radius: 7px;
+  padding: 9px 11px;
+  font-size: 14px;
+  font-family: var(--sans);
+  background: #fff;
+  color: var(--ink);
+}
+
+.input:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: -1px;
+  border-color: var(--accent);
+}
+
+.inputError {
+  border-color: #b3261e;
+}
+
+.genderRow {
+  display: flex;
+  gap: 10px;
+}
+
+.genderOption {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid #cdd2da;
+  border-radius: 8px;
+  padding: 8px 12px;
+  cursor: pointer;
+  font-size: 13.5px;
+}
+
+.genderOption input {
+  accent-color: var(--accent);
+}
+
+.genderSelected {
+  border-color: var(--accent);
+  background: rgba(29, 53, 87, 0.06);
+}
+
+.genderSil {
+  width: 26px;
+  height: 26px;
+  object-fit: contain;
+  opacity: 0.65;
+}
+
+.error {
+  color: #b3261e;
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+.warning {
+  background: #fdf3e1;
+  border: 1px solid #e8c98a;
+  color: #7a5a14;
+  border-radius: 7px;
+  padding: 8px 11px;
+  font-size: 12.5px;
+  margin-bottom: 14px;
+}
+
+.citizenRow {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  background: #fdf0ef;
+  border: 1px solid #efc4c0;
+  border-radius: 8px;
+  padding: 10px 12px;
+  margin-bottom: 14px;
+  font-size: 13px;
+  line-height: 1.45;
+  cursor: pointer;
+}
+
+.citizenRow input {
+  margin-top: 2px;
+  accent-color: var(--leaf-red);
+}
+
+.buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.btn {
+  border-radius: 8px;
+  padding: 9px 18px;
+  font-size: 13.5px;
+  font-weight: 600;
+  border: 1px solid transparent;
+}
+
+.save {
+  background: var(--accent);
+  color: #fff;
+}
+
+.save:hover {
+  background: #16294a;
+}
+
+.cancel {
+  background: #fff;
+  color: var(--ink);
+  border-color: #cdd2da;
+}
+
+.cancel:hover {
+  background: #f2f4f7;
+}

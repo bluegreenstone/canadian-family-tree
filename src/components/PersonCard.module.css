@@ -1,0 +1,176 @@
+.wrap {
+  position: relative;
+  width: var(--card-w);
+}
+
+.leafClip {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  border-radius: 6px;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.leaf {
+  position: absolute;
+  left: 62%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  height: 92%;
+  aspect-ratio: 1 / 1;
+  color: var(--leaf-red);
+  opacity: 0.18;
+}
+
+.card {
+  position: relative;
+  z-index: 1;
+  min-height: 118px;
+  border-radius: 8px;
+  padding: 18px 14px 14px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.lineage {
+  background: #fff;
+  border: 2px solid var(--ink);
+  box-shadow: 0 1px 3px rgba(31, 36, 48, 0.12);
+}
+
+.spouse {
+  background: rgba(255, 255, 255, 0.82);
+  border: 1px solid var(--line);
+  color: var(--muted-ink);
+}
+
+.chipG {
+  position: absolute;
+  top: -11px;
+  left: 12px;
+  background: var(--accent);
+  color: #fff;
+  font-family: var(--serif);
+  font-weight: 700;
+  font-size: 13px;
+  line-height: 1;
+  padding: 4px 10px;
+  border-radius: 999px;
+  letter-spacing: 0.5px;
+}
+
+.chipSpouse {
+  position: absolute;
+  top: -10px;
+  left: 12px;
+  background: var(--app-bg);
+  color: var(--muted-ink);
+  border: 1px solid var(--line);
+  font-size: 11px;
+  line-height: 1;
+  padding: 3px 9px;
+  border-radius: 999px;
+  letter-spacing: 0.4px;
+}
+
+.actions {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  display: flex;
+  gap: 4px;
+}
+
+.actionBtn {
+  border: none;
+  background: transparent;
+  color: #aab1bd;
+  font-size: 13px;
+  line-height: 1;
+  padding: 3px 5px;
+  border-radius: 4px;
+}
+
+.actionBtn:hover {
+  background: rgba(31, 36, 48, 0.08);
+  color: var(--ink);
+}
+
+.silWell {
+  position: relative;
+  z-index: 1;
+  flex: 0 0 auto;
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background: #eceff3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.spouse .silWell {
+  background: #f1f2f5;
+}
+
+.sil {
+  width: 42px;
+  height: 42px;
+  object-fit: contain;
+  opacity: 0.62;
+  margin-top: 10px;
+}
+
+.spouse .sil {
+  opacity: 0.42;
+}
+
+.fields {
+  position: relative;
+  z-index: 1;
+  min-width: 0;
+}
+
+.name {
+  font-family: var(--serif);
+  font-weight: 700;
+  font-size: 15.5px;
+  color: var(--ink);
+  margin-bottom: 4px;
+  overflow-wrap: break-word;
+}
+
+.spouse .name {
+  color: #444a55;
+}
+
+.maiden {
+  font-weight: 400;
+  font-style: italic;
+  font-size: 13px;
+  color: var(--muted-ink);
+}
+
+.unnamed {
+  font-style: italic;
+  font-weight: 400;
+  color: var(--muted-ink);
+}
+
+.detail {
+  font-size: 12px;
+  line-height: 1.5;
+  color: #4a5160;
+}
+
+.spouse .detail {
+  color: var(--muted-ink);
+}
+
+.detailLabel {
+  color: var(--muted-ink);
+  font-size: 11px;
+}
